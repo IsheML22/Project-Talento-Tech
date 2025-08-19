@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <title>Solarve — Energía Solar para Empresas y Hogares</title>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#175491" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Agregar FontAwesome para usar el ícono de WhatsApp -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <nav class="nav">
+    <a class="brand" href="index.html" aria-label="Solarve - Inicio">
+      <img src="images/logo-solarve.png" alt="Logo Solarve" />
+      <span class="brand-name">Solarve</span>
+    </a>
+    <button id="mobileToggle" class="mobile-toggle" aria-label="Abrir menú">&#9776;</button>
+    <div id="navLinks" class="nav-links" role="navigation">
+      <a href="index.html">Inicio</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="proyectos.html">Proyectos</a>
+      <a class="cta" href="#contacto">Contacto</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="kicker reveal-on-scroll">Energía limpia para un futuro mejor</p>
+        <h1 class="h1 reveal-on-scroll">Diseñamos e instalamos <span style="color:var(--green)">sistemas fotovoltaicos</span> eficientes</h1>
+        <p class="lead reveal-on-scroll">Para desarrolladores y equipos técnicos: documentación clara, procesos estandarizados y especificaciones listas para integrar con tus aplicaciones o dashboards.</p>
+        <button class="cta reveal-on-scroll" onclick="location.href='servicios.html'">Ver servicios</button>
+      </div>
+      <div class="hero-card reveal-on-scroll" role="img" aria-label="Resumen de beneficios">
+        <div class="dot" aria-hidden="true"></div>
+        <div>
+          <strong>Por qué Solarve</strong>
+          <p class="meta">Monitoreo, integración vía API (próximamente), reportes de producción y mantenimiento preventivo estandarizado.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Qué hacemos</h2>
+      <p class="section-sub">Ingeniería, instalación y mantenimiento de paneles solares con foco en calidad y medición.</p>
+      <div class="grid">
+        <article class="card reveal-on-scroll">
+          <span class="badge green">Instalación</span>
+          <h3>Sistemas llave en mano</h3>
+          <p class="meta">Levantamiento, diseño, dimensionamiento, montaje y puesta en marcha cumpliendo normas RETIE.</p>
+        </article>
+        <article class="card reveal-on-scroll">
+          <span class="badge">Mantenimiento</span>
+          <h3>Preventivo y correctivo</h3>
+          <p class="meta">Limpieza, revisión de conexiones, protección contra sobretensiones, diagnóstico y reemplazo de componentes.</p>
+        </article>
+        <article class="card reveal-on-scroll">
+          <span class="badge" style="background:linear-gradient(135deg,var(--blue),var(--green));">Monitoreo</span>
+          <h3>Producción y analítica</h3>
+          <p class="meta">Dashboards de rendimiento, alertas y KPIs para decisiones basadas en datos.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contacto" class="footer">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <h3>Solarve</h3>
+        <p>Soluciones de energía solar con estándares de calidad y enfoque en sostenibilidad.</p>
+        <p><strong>Tel:</strong> 300 000 0000</p>
+        <p><strong>Correo:</strong> <a href="mailto:contacto@solarve.com">contacto@solarve.com</a></p>
+        <p><strong>Dirección:</strong> Calle 123 #45-67, Bogotá, Colombia</p>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <p><a href="index.html">Inicio</a></p>
+        <p><a href="servicios.html">Servicios</a></p>
+        <p><a href="proyectos.html">Proyectos</a></p>
+      </div>
+      <div>
+        <h4>Redes</h4>
+        <p><a href="#">Facebook</a></p>
+        <p><a href="#">LinkedIn</a></p>
+      </div>
+      <!-- Agregado botón de WhatsApp -->
+      <div>
+        <h4>Contacto rápido</h4>
+        <!-- Aquí es donde pega el icono de WhatsApp -->
+        <a href="https://wa.me/573000000000" target="_blank" class="whatsapp-button">
+          <i class="fab fa-whatsapp"></i> ¡Escríbenos por WhatsApp!
+        </a>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year"></span> Solarve. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+<button id="backToTop" aria-label="Subir al inicio">↑</button>
+<script src="script.js"></script>
+
+</body>
+</html>

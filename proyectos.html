@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <title>Proyectos — Solarve</title>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#175491" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+
+<header class="header">
+  <nav class="nav">
+    <a class="brand" href="index.html" aria-label="Solarve - Inicio">
+      <img src="images/logo-solarve.png" alt="Logo Solarve" />
+      <span class="brand-name">Solarve</span>
+    </a>
+    <button id="mobileToggle" class="mobile-toggle" aria-label="Abrir menú">&#9776;</button>
+    <div id="navLinks" class="nav-links" role="navigation">
+      <a href="index.html">Inicio</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="proyectos.html">Proyectos</a>
+      <a class="cta" href="#contacto">Contacto</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="section" style="padding-top:120px;">
+    <div class="container">
+      <h1 class="section-title">Proyectos y Testimonios</h1>
+      <p class="section-sub">Ejemplos reales sin carrusel — tarjetas fijas en cuadrícula.</p>
+
+      <div class="grid grid-2">
+        <article class="card reveal-on-scroll">
+          <h3>Comercio — 15 kWp</h3>
+          <p class="meta">Ahorro estimado 28% anual. Producción monitorizada con alertas.</p>
+          <div class="project-thumb" aria-hidden="true">Proyecto A</div>
+        </article>
+        <article class="card reveal-on-scroll">
+          <h3>Vivienda — 5 kWp</h3>
+          <p class="meta">Reducción de 2.4 tCO₂/año. Mantenimiento programado trimestral.</p>
+          <div class="project-thumb" aria-hidden="true">Proyecto B</div>
+        </article>
+        <article class="card reveal-on-scroll">
+          <h3>Industrial — 50 kWp</h3>
+          <p class="meta">Integración con dashboard de consumo y generación.</p>
+          <div class="project-thumb" aria-hidden="true">Proyecto C</div>
+        </article>
+        <article class="card reveal-on-scroll">
+          <h3>Testimonio</h3>
+          <p class="meta">“Equipo profesional, documentación clara y entregables a tiempo.”</p>
+          <div class="project-thumb" aria-hidden="true">Cliente</div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contacto" class="footer">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <h3>Solarve</h3>
+        <p>Soluciones de energía solar con estándares de calidad y enfoque en sostenibilidad.</p>
+        <p><strong>Tel:</strong> 300 000 0000</p>
+        <p><strong>Correo:</strong> <a href="mailto:contacto@solarve.com">contacto@solarve.com</a></p>
+        <p><strong>Dirección:</strong> Calle 123 #45-67, Bogotá, Colombia</p>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <p><a href="index.html">Inicio</a></p>
+        <p><a href="servicios.html">Servicios</a></p>
+        <p><a href="proyectos.html">Proyectos</a></p>
+      </div>
+      <div>
+        <h4>Redes</h4>
+        <p><a href="#">Facebook</a></p>
+        <p><a href="#">LinkedIn</a></p>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year"></span> Solarve. Todos los derechos reservados.</p>
+  </div>
+</footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+<button id="backToTop" aria-label="Subir al inicio">↑</button>
+<script src="script.js"></script>
+
+</body>
+</html>
